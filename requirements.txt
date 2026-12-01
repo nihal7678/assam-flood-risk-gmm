@@ -1,0 +1,15 @@
+geopandas==1.2.0
+imdlib==0.4.0
+matplotlib==3.11.2
+netCDF4==1.7.4
+numpy==2.4.6
+osmnx==2.1.1
+pandas==3.0.6
+regionmask==0.13.0
+scikit-learn==1.9.1
+scipy==1.17.1
+seaborn==0.13.2
+shap==0.51.0
+shapely==2.1.2
+xarray==2026.9.0
+xgboost==3.2.0

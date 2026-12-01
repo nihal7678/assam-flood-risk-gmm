@@ -1,0 +1,23 @@
+name: assam-flood-risk
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - geopandas
+  - matplotlib
+  - netcdf4
+  - numpy
+  - osmnx
+  - pandas
+  - regionmask
+  - scikit-learn
+  - scipy
+  - seaborn
+  - shap
+  - shapely
+  - xarray
+  - xgboost
+  - jupyter
+  - pip
+  - pip:
+      - imdlib
