@@ -15,9 +15,23 @@ No ground-truth flood labels, so results are not validated. Discharge is modelle
 measured. Only 10 seasons. The district map does not reproduce static flooded-area data;
 it indicates recurring extreme rain and river conditions, not flood risk.
 
-## How to run
-Run the notebooks in order (01 to 07). Notebooks 02 and 05 download IMD and GloFAS data
-and need internet (GloFAS needs a free Copernicus CDS account and API key).
+## Data and how to run
+
+The rainfall data download automatically. The GloFAS discharge files must be downloaded
+manually first.
+
+1. **IMD rainfall:** notebook `02_rain.ipynb` downloads it with the `imdlib` package
+   (internet needed).
+2. **GloFAS discharge (manual):** download GloFAS v4.0 historical river discharge
+   (daily mean, NetCDF) for June to September, 2015 to 2024, for the Assam area
+   (about lat 23.9 to 28.6, lon 89.4 to 96.6) from the Copernicus Emergency Management
+   Service GloFAS download page (free account needed). Save the files in the folder that
+   `05_discharge.ipynb` reads from, then run that notebook.
+3. Run the notebooks in order, 01 to 07.
+
+Note: one cell in `07_modelling.ipynb` reads `data/final/control_sample_key.csv`, which is
+not included. It is the answer sheet for a manual verification check done by the team.
+Skip that cell to reproduce the main results.
 
 ## Data sources and credits
 IMD gridded rainfall; Copernicus/ECMWF GloFAS v4.0; OpenStreetMap contributors (ODbL);
